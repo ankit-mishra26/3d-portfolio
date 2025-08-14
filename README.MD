@@ -2,7 +2,7 @@
 
 <div align="center">
   
-  [![Live Demo](https://img.shields.io/badge/Live-Demo-00ff88?style=for-the-badge&logo=vercel)](your-deployed-url-here)
+  [![Live Demo](https://img.shields.io/badge/Live-Demo-00ff88?style=for-the-badge&logo=vercel)](https://regal-dolphin-32970b.netlify.app/)
   [![GitHub](https://img.shields.io/badge/Source-Code-ff0088?style=for-the-badge&logo=github)](https://github.com/ankit-mishra26/3d-portfolio)
   [![License](https://img.shields.io/badge/License-MIT-0088ff?style=for-the-badge)](LICENSE)
   
@@ -443,7 +443,7 @@ If this project helped you or inspired your own portfolio:
   
   *Turning data into stories, and stories into experiences*
   
-  [![Portfolio](https://img.shields.io/badge/Portfolio-Live-00ff88?style=for-the-badge)](your-deployed-url-here)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-Live-00ff88?style=for-the-badge)](https://regal-dolphin-32970b.netlify.app/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ankit-mishra-profile)
   [![Email](https://img.shields.io/badge/Email-Contact-ff0088?style=for-the-badge&logo=gmail)](mailto:ankitmishra.wrk@gmail.com)
   
